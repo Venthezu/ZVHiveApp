@@ -1,0 +1,3 @@
+// !IMPORTANT: This is a minimal placeholder project.pbxproj generated for CI purposes.
+// For full Xcode development open Xcode and let it manage these files.
+{}

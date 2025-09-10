@@ -1,0 +1,5 @@
+Notes:
+- Package / application id has been set to com.zuu.zvhive for Android and iOS placeholders.
+- For Android release APK signing: add your keystore (key.jks) into android/app and configure signing in android/app/build.gradle.
+- For iOS release without codesign: Codemagic can run 'flutter build ios --release --no-codesign' but to produce a signed IPA you must provide code signing credentials.
+- This prepared project contains a minimal ios/Runner.xcodeproj with a shared scheme so CI can detect the Runner scheme.
